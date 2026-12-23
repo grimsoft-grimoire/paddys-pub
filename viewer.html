@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paddy’s Pub · Walkthrough</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#120f0c;color:#f5e9ca;font:14px system-ui,sans-serif}
+body{overflow:hidden}main,#model{position:absolute;inset:0}canvas{width:100%;height:100%;display:block;outline:none;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+nav,aside,#tips{position:absolute;display:flex;align-items:center;gap:6px;left:20px;bottom:20px;padding:6px;background:#100e0bd9;border:1px solid #d1b57954;border-radius:9px;box-shadow:0 3px 18px #0004}
+button,select,a{color:inherit;background:#342d24;border:0;border-radius:5px;padding:9px 13px;font:inherit;cursor:pointer;text-decoration:none}
+button:hover,select:hover,a:hover{background:#554736}select{background:#204336}option{color:#f2e8d8}
+#tips{bottom:76px;line-height:1.65;max-width:380px;padding:16px}#tips[hidden],aside,#ref,#stats,.clean nav,.clean aside,.clean #stats,.clean #tips{display:none}
+.compare main{display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:2px;padding:0 16px}
+.compare #model,.compare #ref{position:relative;display:block;width:100%;aspect-ratio:16/9}
+.compare aside{display:flex;left:auto;right:18px;max-width:46%;padding:8px 12px;gap:14px}
+.compare #stats{display:block;position:absolute;left:20px;top:20px;color:#dbcba8;font:13px monospace}
+#ref iframe{width:100%;height:100%;border:0}#source{white-space:nowrap}
+@media(max-width:950px){.compare main{grid-template-columns:1fr;justify-items:center}.compare #model,.compare #ref{width:min(100%,67vh)}nav{left:5px;bottom:6px;font-size:12px;gap:3px}button,select{padding:8px 6px}.compare aside{top:5px;bottom:auto;max-width:100%;font-size:11px}.compare #stats{display:none}}
+</style></head>
+<body>
+<main><div id="model"></div><div id="ref"><div id="tour"></div></div></main>
+<nav><select id="places" aria-label="Camera position"></select><button id="reset">Reset view</button><button id="compare">Compare with FX</button><button id="help">Controls</button></nav>
+<div id="tips" hidden>Walk with W A S D. Drag or use the arrows to look around. Scroll to adjust the field of view. Use 1–9 for camera positions, R to reset and H to hide the controls. In comparison mode, pause the tour and drag its image to match the suggested landmark.</div>
+<aside><a id="source" target="_blank" rel="noopener">FX tour</a><span id="cue"></span></aside>
+<div id="stats"></div><script>/* bundle */</script></body></html>
+

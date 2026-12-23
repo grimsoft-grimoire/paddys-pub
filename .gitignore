@@ -1,0 +1,29 @@
+# Installed dependencies
+/node_modules/
+
+# Local credentials and secret overrides
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+!.dev.vars.sample
+!.dev.vars.template
+.netrc
+_netrc
+.git-credentials
+credentials.json
+service-account*.json
+secrets.json
+secrets.local.*
+.secrets/
+.aws/credentials
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
